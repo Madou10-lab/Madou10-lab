@@ -24,7 +24,7 @@
 
 ###
 
-<p align="left">🧠 R&D AI Engineer | Computer Vision Researcher<br><br>Currently doing a PhD in Computer Vision @Efrei Research Lab & @French Federation of Tennis 🎾<br>Since 2022, I've been working on sports video analysis using AI, merging deep technical skills with a love for solving real-world challenges in sports.<br><br>🔍 Areas of Interest<br>- Computer Vision (Main)<br>- Large Language Models (LLMs)<br>- Generative AI (GenAI)<br>- Multimodal Learning</p>
+<p align="left">🧠 R&D AI Model Architect Engineer | Computer Vision Researcher<br><br>Currently doing a PhD in Computer Vision @Efrei Research Lab & @French Federation of Tennis 🎾<br>Since 2022, I've been working on sports video analysis using AI, merging deep technical skills with a love for solving real-world challenges in sports.<br><br>🔍 Areas of Interest<br>- Computer Vision (Main)<br>- General World Models (GWMs)<br>- Video Generative Models <br>- Multimodal Learning</p>
 
 ###
 
