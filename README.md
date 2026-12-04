@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Ahmed Jouini, PhD, AI Researcher and Engineer, computer vision. I build vision models that turn raw video into structured understanding of complex activity." />
+  <img src="assets/header.svg" width="100%" alt="Ahmed Jouini, PhD, AI researcher and engineer. From computer vision to generative world models: AI that learns how the world works and imagines what comes next." />
 </p>
 
 <p align="center">
@@ -12,16 +12,29 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="Peer-reviewed: WACV 2027, KES 2026, ICAART 2025, AIAI 2024. Research program: project lead, French Tennis Federation, 2023 to 2026. PhD: Artificial Intelligence, defended 24 November 2026." />
+  <img src="assets/stats.svg" width="100%" alt="Now: generative world models, physical intelligence from vision. PhD in computer science, defended 24 November 2026, Université Paris-Panthéon-Assas. Peer-reviewed: WACV 2027, KES 2026, ICAART 2025, AIAI 2024." />
 </p>
 
 <img src="assets/section-about.svg" width="100%" alt="About me" />
 
-I'm an AI researcher and engineer who loves teaching machines to understand what they see. During my PhD at Efrei Research Lab, carried out with the French Tennis Federation, I built models that read tennis from a single broadcast camera: **when** actions happen, **where** they are on court, **what** stroke is played and **how** a player plays.
+I'm an AI researcher and engineer who loves teaching machines to understand what they see. I come from computer vision: during my PhD at Efrei Research Lab, carried out with the French Tennis Federation, I built models that read tennis from a single broadcast camera, recovering **when** actions happen, **where** they are on court, **what** stroke is played and **how** a player plays.
 
-Today I'm drawn to **world models**: systems that learn how the physical world works by watching and interacting with it, the way we do.
+Today I'm fully focused on **generative world models**.
 
-<img src="assets/section-work.svg" width="100%" alt="Featured work" />
+<img src="assets/section-focus.svg" width="100%" alt="Current focus: world models" />
+
+A world model is an internal simulator: it learns how an environment behaves, then predicts what comes next and what an action would change. I work on generative world models that learn this the way we do, from vision and interaction.
+
+**What I bring from my PhD**
+
+- **Temporal dynamics**: state space models (Mamba, Mamba-2) for long sequences in linear time (TAL4Tennis, StrokeNet)
+- **Bodies and objects in motion**: 2D/3D human pose, body meshes and ball trajectories (Fine-Tennis10, StrokeNet)
+- **Geometry from a single camera**: registering video frames to a metric model of the scene (CourtAlign)
+- **Learning without labels**: self-supervised representation learning (CourtStyle)
+
+<img src="assets/section-phd.svg" width="100%" alt="PhD research, 2023 to 2026: video understanding" />
+
+<p align="center"><sub>Thesis: <i>Learning Structured Representations for Tennis Video Understanding from a Single Broadcast Camera</i><br/>Université Paris-Panthéon-Assas · Efrei Research Lab · with the French Tennis Federation</sub></p>
 
 <p align="center">
   <a href="https://github.com/Madou10-lab/StrokeNet"><img src="assets/card-strokenet.svg" width="49%" alt="StrokeNet: pose and ball-trajectory fusion with Mamba-2 for stroke recognition (WACV 2027)" /></a>
@@ -43,9 +56,9 @@ Today I'm drawn to **world models**: systems that learn how the physical world w
 </p>
 
 <p align="center">
-  <sub>Video understanding · Action recognition & localization · 2D/3D pose · Detection & tracking · Homography · State space models · Self-supervised learning · World models</sub>
+  <sub>Generative models · World models · State space models · Transformers · Vision foundation models · Multimodal learning · Self-supervised learning · Video understanding · Action recognition & localization · 2D/3D pose · Detection & tracking · Homography</sub>
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Perception, motion, structure, understanding. ahmedjouini.com" />
+  <img src="assets/footer.svg" width="100%" alt="Perception, representation, dynamics, imagination. ahmedjouini.com" />
 </p>
